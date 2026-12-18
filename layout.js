@@ -169,6 +169,7 @@
         '</div>' +
         '<div class="footer-bottom">' +
           '<span>&copy; ' + year + ' HappyTrip. ყველა უფლება დაცულია.</span>' +
+          '<a class="made-by" href="https://brickstudio-three.vercel.app" target="_blank" rel="noopener"><svg class="made-by-mark" viewBox="0 0 120 100" aria-hidden="true"><rect x="6" y="6" width="108" height="88" rx="15" fill="none" stroke="currentColor" stroke-width="7"/><path d="M9.5 28.5H110.5" stroke="currentColor" stroke-width="6"/><circle cx="20.5" cy="17.5" r="3.4" fill="currentColor"/><circle cx="31.5" cy="17.5" r="3.4" fill="currentColor"/><rect x="18" y="71" width="40" height="12" rx="2.6" fill="currentColor"/><rect x="62" y="71" width="40" height="12" rx="2.6" fill="currentColor"/><rect x="18" y="55" width="18" height="12" rx="2.6" fill="currentColor"/><rect x="40" y="55" width="40" height="12" rx="2.6" fill="currentColor"/><rect x="84" y="55" width="18" height="12" rx="2.6" fill="currentColor"/><rect x="18" y="39" width="40" height="12" rx="2.6" fill="currentColor"/><rect x="62" y="39" width="40" height="12" rx="2.6" fill="#ff5a1f"/></svg><span>დამზადებულია Brick Studio-ს მიერ</span></a>' +
           '<div class="footer-legal"><a href="terms.html">პირობები</a><a href="privacy.html">კონფიდენციალურობა</a><a href="sitemap.html">საიტის რუკა</a></div>' +
         '</div>' +
       '</div>';
